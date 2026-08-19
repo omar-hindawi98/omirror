@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.1](https://github.com/omar-hindawi98/omirror/compare/v0.1.0...v0.1.1) (2026-08-19)
+
+
+### Documentation
+
+* logo and release badge ([b59d2fe](https://github.com/omar-hindawi98/omirror/commit/b59d2fe82117b86f89a48d0976da6cbdb660ba33))
+
 ## 0.1.0 (2026-07-22)
 
 
