@@ -1,9 +1,15 @@
-# OMirror
+<div align="center">
+    
+<img src="docs/assets/logo.png" alt="AMX Mod X GenAI" width="200">
 
-[![CI](https://github.com/omar-hindawi98/omirror/actions/workflows/ci.yml/badge.svg)](https://github.com/omar-hindawi98/omirror/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/omar-hindawi98/omirror)](https://github.com/omar-hindawi98/omirror/releases)
 [![Python](https://img.shields.io/badge/python-3.11%2B-blue?logo=python&logoColor=white)](https://www.python.org/)
 [![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+[![CI](https://github.com/omar-hindawi98/omirror/actions/workflows/ci.yml/badge.svg)](https://github.com/omar-hindawi98/omirror/actions/workflows/ci.yml)
+
+</div>
 
 A Raspberry Pi smart mirror with a pygame GUI, Bluetooth LE configuration, RGB LED control, and an iOS companion app.
 
